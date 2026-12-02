@@ -13,7 +13,7 @@ PHP + MySQL donor registry with full CRUD.
 1. Copy folder into `htdocs/`
 2. Import `database.sql` in phpMyAdmin
 3. Edit credentials in `config/db.php`
-4. Open `http://localhost/1-blood-donation-finder/`
+4. Open `http://localhost/blood-donation-finder/`
 
 ## Tech
 PHP 8, MySQL, PDO, HTML5, CSS3
